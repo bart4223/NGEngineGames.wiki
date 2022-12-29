@@ -1,0 +1,1 @@
+The GamePad works with 8x8 Dot RGB Matrix and then eNGine Game Shield. The firmware for the game pad is powered by Arduino Mega.
