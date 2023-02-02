@@ -4,4 +4,7 @@ The GamePad works with 8x8 Dot RGB Matrix and the [eNGine Game Shield](https://g
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamepad/images/GamePadI0.png) <br>
 
 # Revision I1
+![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamepad/images/GamePadI1.png) <br>
+
+# Revision I2
 Coming soon...
