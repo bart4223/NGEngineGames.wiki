@@ -7,4 +7,8 @@ The GamePad works with 8x8 Dot RGB Matrix and the [eNGine Game Shield](https://g
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamepad/images/GamePadI1.png) <br>
 
 # Revision I2
+## The Dude gamble Tetris.
+![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamepad/images/GamePadI1.png) <br>
+
+# Revision I3
 Coming soon...
