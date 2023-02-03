@@ -1,10 +1,10 @@
 Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](https://www.sunfounder.com/products/rgb-matrix).
 
 # Dot
-<img src="https://github.com/bart4223/NGEngineGames/blob/main/docs/images/games/Dot.png" width="200" height="200">
+<img src="https://github.com/bart4223/NGEngineGames/blob/main/docs/images/games/Dot.png" width="150" height="150">
 
 # Snake
-<img src="https://github.com/bart4223/NGEngineGames/blob/main/docs/images/games/Snake.png" width="200" height="200">
+<img src="https://github.com/bart4223/NGEngineGames/blob/main/docs/images/games/Snake.png" width="150" height="150">
 
 # Asteroids
 
