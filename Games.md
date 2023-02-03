@@ -13,4 +13,4 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/docs/images/games/Tetris.png" width="150" height="150">
 
 # Boulderdash
-<img src="https://github.com/bart4223/NGEngineGames/blob/main/docs/images/games/Boulderdash.png" width="450" height="450">
+<img src="https://github.com/bart4223/NGEngineGames/blob/main/docs/images/games/Boulderdash2.png" width="450" height="450">
