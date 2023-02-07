@@ -7,7 +7,7 @@ The GamePad works with 8x8 Dot RGB Matrix from [sunfounder](https://www.sunfound
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamepad/images/GamePadI1.png) <br>
 
 # Revision I2
-## The Dude gamble [Tetris](https://github.com/bart4223/NGEngineGames/wiki/Games#tetris)
+## The Dude gambles [Tetris](https://github.com/bart4223/NGEngineGames/wiki/Games#tetris)
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamepad/images/GamePadI2.png) <br>
 
 # Revision I3
