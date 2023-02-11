@@ -8,6 +8,8 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelOne.png" width="450" height="450"> <br>
 ## Level Two
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelTwo.png" width="450" height="450">
+## Level Three
+<img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelThree.png" width="450" height="450">
 
 # Dot
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/dot/images/Dot.png" width="150" height="150">
