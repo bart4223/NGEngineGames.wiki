@@ -13,11 +13,11 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelThree.png" width="450" height="450"> <br>
 ## Level Four
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelFour.png" width="450" height="450"> <br>
-
 [Boulderdash](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameBoulderdash.cpp) is a game to collect diamonds.
 
 # Dot
-<img src="https://github.com/bart4223/NGEngineGames/blob/main/games/dot/images/Dot.png" width="150" height="150">
+<img src="https://github.com/bart4223/NGEngineGames/blob/main/games/dot/images/Dot.png" width="150" height="150"> <br>
+[Dot](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameDot.cpp) is a game to catch the dot.
 
 # Snake
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/snake/images/Snake.png" width="150" height="150">
