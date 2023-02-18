@@ -20,7 +20,8 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 [Dot](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameDot.cpp) is a game to catch the dot.
 
 # Snake
-<img src="https://github.com/bart4223/NGEngineGames/blob/main/games/snake/images/Snake.png" width="150" height="150">
+<img src="https://github.com/bart4223/NGEngineGames/blob/main/games/snake/images/Snake.png" width="150" height="150"> <br>
+[Snake](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameSnake.cpp) is a game to feed the snake.
 
 # [Tetris](https://youtu.be/k46E-J9bJDA)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/tetris/images/Tetris.png" width="150" height="150">
