@@ -25,4 +25,4 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 
 # [Tetris](https://youtu.be/k46E-J9bJDA)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/tetris/images/Tetris.png" width="150" height="150"> <br>
-[Tetris](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameTeris.cpp) is a game to stacking the [tetrominos](https://en.wikipedia.org/wiki/Tetromino).
+[Tetris](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameTetris.cpp) is a game to stacking the [tetrominos](https://en.wikipedia.org/wiki/Tetromino).
