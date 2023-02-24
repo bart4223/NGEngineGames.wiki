@@ -31,4 +31,4 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 | Name      | Highscore |
 |-----------|-----------|
 | Amination | 35        |
-| Bart4223  | 17        |
+| Bart4223  | 24        |
