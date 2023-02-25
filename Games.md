@@ -17,9 +17,9 @@ Level three introduce bombs.
 
 ## Level Four
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelFour.png" width="450" height="450"> <br>
-Level three introduce mobs.
+Level four introduce mobs.
 ## Level Five
-Level three introduce lava.
+Level five introduce lava.
 Coming soon...
 
 # [Dot](https://youtu.be/XUcBvM9rwE4)
