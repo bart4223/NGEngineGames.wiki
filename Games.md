@@ -15,10 +15,10 @@ Level three introduce bombs.
 
 ## Level Four
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelFour.png" width="450" height="450"> <br>
-[Boulderdash](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameBoulderdash.cpp) is a game to collect diamonds.
 Level three introduce mobs.
 ## Level Five
-Level three introduce lava.
+Level three introduce lava. <br>
+[Boulderdash](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameBoulderdash.cpp) is a game to collect diamonds.
 Coming soon...
 
 # [Dot](https://youtu.be/XUcBvM9rwE4)
