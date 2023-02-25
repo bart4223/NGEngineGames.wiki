@@ -12,14 +12,13 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 ## Level Three
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelThree.png" width="450" height="450"> <br>
 Level three introduce bombs.
-<span style="color:red">
-Text_content
-</style>
 
 ## Level Four
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelFour.png" width="450" height="450"> <br>
 [Boulderdash](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameBoulderdash.cpp) is a game to collect diamonds.
+Level three introduce mobs.
 ## Level Five
+Level three introduce lava.
 Coming soon...
 
 # [Dot](https://youtu.be/XUcBvM9rwE4)
