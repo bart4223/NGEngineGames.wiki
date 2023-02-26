@@ -38,4 +38,4 @@ Level five introduce lava.
 | Name      | Highscore |
 |-----------|-----------|
 | Amination | 35        |
-| Bart4223  | 24        |
+| Bart4223  | 32        |
