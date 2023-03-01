@@ -37,5 +37,5 @@ Level five introduce lava.
 ## Hall of Fame
 | Name      | Highscore |
 |-----------|-----------|
-| Amination | 35        |
-| Bart4223  | 32        |
+| Bart4223  | 35        |
+| Amination | 36        |
