@@ -38,4 +38,5 @@ Level five introduce lava.
 | Name      | Highscore |
 |-----------|-----------|
 | Amination | 71        |
+| Khamshot  | 53        |
 | Bart4223  | 36        |
