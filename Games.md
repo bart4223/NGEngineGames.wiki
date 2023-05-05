@@ -35,9 +35,9 @@ Level five introduce lava.
 [Tetris](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameTetris.cpp) is a game to stacking the [tetrominos](https://en.wikipedia.org/wiki/Tetromino).
 
 ## Hall of Fame
-| Name       | Highscore |
-|------------|-----------|
-| Amination  | 71        |
-| Khamshot   | 53        |
-| Spielrname | 53        |
-| Bart4223   | 51        |
+| Name        | Highscore |
+|-------------|-----------|
+| Amination   | 71        |
+| Khamshot    | 53        |
+| Spielername | 53        |
+| Bart4223    | 51        |
