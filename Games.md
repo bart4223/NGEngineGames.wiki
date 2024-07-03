@@ -2,7 +2,7 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 
 # [Asteroids](https://youtu.be/3Woq6_fkKyA)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/asteroids/images/Asteroids.png" width="150" height="150"> <br>
-[Asteroids](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameAsteroids.cpp) is a game shoot down asteroids with a spaceship. 
+[Asteroids](https://github.com/bart4223/NGEngineGames/blob/main/src/NGColorDotMatrixGameAsteroids.cpp) is a game shoot down asteroids with a spaceship. 
 
 # [Boulderdash](https://youtu.be/LyI3OymOU1A)
 ## Level One
