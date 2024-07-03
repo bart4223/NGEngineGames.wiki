@@ -7,7 +7,7 @@ Engine games supports current games with 8x8 Color Dot Matrix from [sunfounder](
 # [Boulderdash](https://youtu.be/LyI3OymOU1A)
 ## Level One
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelOne.png" width="450" height="450"> <br>
-[Boulderdash](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameBoulderdash.cpp) is a game to collect diamonds.
+[Boulderdash](https://github.com/bart4223/NGEngineGames/blob/main/src/NGColorDotMatrixGameBoulderdash.cpp) is a game to collect diamonds.
 
 ## Level Two
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/boulderdash/images/LevelTwo.png" width="450" height="450"> <br>
@@ -24,15 +24,15 @@ Level five introduce lava.
 
 # [Dot](https://youtu.be/XUcBvM9rwE4)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/dot/images/Dot.png" width="150" height="150"> <br>
-[Dot](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameDot.cpp) is a game to catch the dot.
+[Dot](https://github.com/bart4223/NGEngineGames/blob/main/src/NGColorDotMatrixGameDot.cpp) is a game to catch the dot.
 
 # [Snake](https://youtu.be/KSB_BSd9qFo)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/snake/images/Snake.png" width="150" height="150"> <br>
-[Snake](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameSnake.cpp) is a game to feed the snake.
+[Snake](https://github.com/bart4223/NGEngineGames/blob/main/src/NGColorDotMatrixGameSnake.cpp) is a game to feed the snake.
 
 # [Tetris](https://youtu.be/k46E-J9bJDA)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/tetris/images/Tetris.png" width="150" height="150"> <br>
-[Tetris](https://github.com/bart4223/NGEngineGames/blob/main/src/NG8x8RGBMatrixGameTetris.cpp) is a game to stacking the [tetrominos](https://en.wikipedia.org/wiki/Tetromino).
+[Tetris](https://github.com/bart4223/NGEngineGames/blob/main/src/NGColorDotMatrixGameTetris.cpp) is a game to stacking the [tetrominos](https://en.wikipedia.org/wiki/Tetromino).
 
 ## Hall of Fame
 | Name        | Highscore |
