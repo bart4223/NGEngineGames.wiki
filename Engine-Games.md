@@ -1,6 +1,6 @@
 Welcome to the Engine Games.
 
-The Engine Games works with different eNGine Game Moduls.
+The Engine Games works with different eNGine Game components.
 
 # eNGine Game Shield
 
