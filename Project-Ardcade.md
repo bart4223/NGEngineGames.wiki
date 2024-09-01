@@ -2,5 +2,6 @@ The project [Ardcade](https://github.com/bart4223/NGEngineGames/blob/main/projec
 The firmware for the Machine is powered by [Arduino Mega](https://store.arduino.cc/products/arduino-mega-2560-rev3).
 
 # Mainboard
-![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeMainboardSchema.png) <br>
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeMainboard.png) <br>
+## Schema
+![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeMainboardSchema.png) <br>
