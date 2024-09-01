@@ -1,2 +1,5 @@
 This project [Ardcade](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/ardcade/ardcade.ino) realized a litte Arcade Machine with display [eNGine Game Display](https://github.com/bart4223/NGEngineGames/wiki/Engine-Games#engine-game-display). <br>
 The firmware for the Machine is powered by [Arduino Mega](https://store.arduino.cc/products/arduino-mega-2560-rev3).
+
+# Mainboard
+![Schema](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeMainboard.png) <br>
