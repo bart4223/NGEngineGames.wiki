@@ -9,4 +9,4 @@ The Engine Games works with different eNGine Game components.
 # eNGine Game Display
 
 8x8 LED Strip and LCD for Debug
-![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/Ard.png)
+![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeDisplay8x8.png)
