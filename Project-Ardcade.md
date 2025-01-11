@@ -5,7 +5,8 @@ The firmware for the Game Machine is powered by [Arduino Mega](https://store.ard
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeMainboard.png) <br>
 ## Schema
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeMainboardSchema.png) <br>
-## Game Slot
+## Modules
+### Slot
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/ardcade/images/ArdcadeModuleSlot.png) <br>
 
 # Revision M0
