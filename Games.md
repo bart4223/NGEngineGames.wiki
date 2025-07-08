@@ -41,4 +41,5 @@ Level five introduce lava.
 | Khamshot    | 53        |
 | Spielername | 53        |
 | Bart4223    | 51        |
+| Elisa       | 46        |
 | Henne       | 19        |
