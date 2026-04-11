@@ -12,6 +12,3 @@ The [GamePad](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamep
 
 # Revision I3
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamepad/images/GamePadI3.png) <br>
-
-# Revision I4
-Coming soon...
