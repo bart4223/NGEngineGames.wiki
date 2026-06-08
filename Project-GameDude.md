@@ -5,5 +5,8 @@ The [GameDude](https://github.com/bart4223/NGEngineGames/blob/main/projects/game
 ## Mainboard Front
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/images/GameDude%20-%20Mainboard%20Front%20O0.png) <br>
 
-## Mainboard Back (with Arduino
+## Mainboard Back (with Arduino)
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/images/GameDude%20-%20Mainboard%20Back%20with%20Arduino%20O0.png) <br>
+
+## Mainboard Back
+![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/images/GameDude%20-%20Mainboard%20Back%20O0.png) <br>
