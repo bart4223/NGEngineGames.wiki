@@ -1,4 +1,4 @@
-The [GameDude](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/gamedude/gamedude.ino) works with TFT Display. The firmware for the GameDude is powered by [Arduino Mega](https://store.arduino.cc/products/arduino-mega-2560-rev3).
+The [GameDude](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/gamedude/gamedude.ino) works with TFT Display. The firmware for the GameDude is powered by [Arduino Mega](https://store.arduino.cc/products/arduino-mega-2560-rev3). A special feature of GameDude is the TFT display which can change the orientation.
 
 # Revision O0
 
