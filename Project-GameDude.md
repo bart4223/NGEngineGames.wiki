@@ -12,4 +12,4 @@ The [GameDude](https://github.com/bart4223/NGEngineGames/blob/main/projects/game
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/images/GameDude%20-%20Mainboard%20Back%20O0.png) <br>
 
 # Revision O1
-Coming soon..
+Coming soon...
