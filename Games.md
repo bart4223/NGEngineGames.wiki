@@ -1,4 +1,4 @@
-Engine games supports current games with [Dot Matrix](Project-GamePad), [LED Strips](Project-Ardcade) or [TFT Displays](Project-GameDude) various sizes.
+Engine games supports current games with [Dot RGB Matrix](Project-GamePad), [LED Strips](Project-Ardcade) or [TFT Displays](Project-GameDude) various sizes.
 
 # [Asteroids](https://youtu.be/3Woq6_fkKyA)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/asteroids/images/Asteroids.png" width="150" height="150"> <br>
