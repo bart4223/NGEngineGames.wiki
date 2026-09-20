@@ -11,13 +11,13 @@ The [GameDude](https://github.com/bart4223/NGEngineGames/blob/main/projects/game
 ## Mainboard - Back (without Arduino)
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/images/GameDude%20-%20Mainboard%20Back%20P0.png) <br>
 
-# Revision P1
-## DevConsole
+# DevConsole
+
+## Revision P1
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/images/GameDude%20-%20DevConsole%20P1.png) <br>
 
-# Revision P2
-## DevConsole
+## Revision P2
 ![](https://github.com/bart4223/NGEngineGames/blob/main/projects/gamedude/images/GameDude%20-%20DevConsole%20P2.png) <br>
 
-# Revision P3
+## Revision P3
 Coming soon...
