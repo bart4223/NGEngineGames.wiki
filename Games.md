@@ -2,7 +2,7 @@ Engine games supports current games with [Dot RGB Matrix](Project-GamePad), [LED
 
 # [Asteroids](https://youtu.be/3Woq6_fkKyA)
 <img src="https://github.com/bart4223/NGEngineGames/blob/main/games/asteroids/images/Asteroids.png" width="150" height="150"> <br>
-[Asteroids](https://github.com/bart4223/NGEngineGames/blob/main/src/NGColorDotMatrixGameAsteroids.cpp) is a game shoot down asteroids with a spaceship. 
+[Asteroids](https://github.com/bart4223/NGEngineGames/blob/main/src/games/NGColorDotMatrixGameAsteroids.cpp) is a game shoot down asteroids with a spaceship. 
 
 # [Boulderdash](https://youtu.be/LyI3OymOU1A)
 ## Level One
